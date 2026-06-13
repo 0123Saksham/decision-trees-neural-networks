@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Datasets (not submitted per assignment guidelines)
+*.csv
+!2022CS51141/neural_network/outputs/**/*.csv
+
+# Assignment handout (not part of submission)
+col774_ass3_v1.pdf
+
+# Local working copies outside submission folder
+/neural _network/
+/question_a/
+/question_b/
+/question_c/
+/question_d/
+/question_e/
+/question_f/
+/decision_tree.py
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
