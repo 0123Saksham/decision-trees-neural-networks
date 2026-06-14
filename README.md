@@ -1,9 +1,6 @@
 # Decision Trees & Neural Networks
 
-COL774 Assignment 3 — Implementation of decision trees (with pruning and random forests) and neural networks (from-scratch backpropagation with transfer learning) for classification tasks.
-
-**Student:** Saksham Kumar (2022CS51141)  
-**Course:** COL774 — Machine Learning, IIT Delhi
+Implementation of decision trees (with pruning and random forests) and neural networks (from-scratch backpropagation with transfer learning) for classification tasks.
 
 ## Project Structure
 
